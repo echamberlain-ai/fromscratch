@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>French Practice App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #f1ece4, #e8dfd1);
+            text-align: center;
+            padding: 40px;
+        }
+
+        .app-container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #23485a;
+        }
+
+        .phrase {
+            font-size: 26px;
+            margin: 20px 0;
+            color: #e76f51;
+            font-weight: bold;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin-top: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #264653;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1b2f3a;
+        }
+
+        .feedback {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .score {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        a {
+            display: block;
+            margin-top: 25px;
+            text-decoration: none;
+            color: #264653;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app-container">
+        <h1>French Practice App 🇫🇷</h1>
+        <p>Try to guess what the French phrase means!</p>
+
+        <div class="phrase" id="phraseDisplay"></div>
+
+        <input type="text" id="userInput" placeholder="Type your answer here">
+
+        <br>
+        <button onclick="checkAnswer()">Check Answer</button>
+        <button onclick="newPhrase()">New Phrase</button>
+
+        <div class="feedback" id="feedback"></div>
+        <div class="score" id="score">Score: 0</div>
+
+        <a href="fromscratch.html">← Back to Scratch Page</a>
+    </div>
+
+    <script>
+        const phrases = [
+            { french: "Bonjour", english: "hello" },
+            { french: "Comment ça va ?", english: "how are you" },
+            { french: "Je suis fatigué", english: "i am tired" },
+            { french: "J'adore la musique", english: "i love music" },
+            { french: "Merci beaucoup", english: "thank you very much" },
+            { french: "Où est la gare ?", english: "where is the train station" },
+            { french: "Je m'appelle Ella", english: "my name is ella" },
+            { french: "Il fait beau", english: "the weather is nice" }
+        ];
+
+        let currentPhrase = {};
+        let score = 0;
+
+        function normalize(text) {
+            return text
+                .toLowerCase()
+                .trim()
+                .replace(/[^\w\s]/g, "")
+                .replace(/\s+/g, " ");
+        }
+
+        function newPhrase() {
+            const randomIndex = Math.floor(Math.random() * phrases.length);
+            currentPhrase = phrases[randomIndex];
+
+            document.getElementById("phraseDisplay").textContent = currentPhrase.french;
+            document.getElementById("feedback").textContent = "";
+            document.getElementById("userInput").value = "";
+        }
+
+        function checkAnswer() {
+            const userAnswer = normalize(document.getElementById("userInput").value);
+            const correctAnswer = normalize(currentPhrase.english);
+
+            if (userAnswer === correctAnswer) {
+                document.getElementById("feedback").textContent = "✅ Correct!";
+                score++;
+            } else {
+                document.getElementById("feedback").textContent =
+                    "❌ Correct answer: " + currentPhrase.english;
+            }
+
+            document.getElementById("score").textContent = "Score: " + score;
+        }
+
+        // start app
+        newPhrase();
+    </script>
+
+</body>
+</html>

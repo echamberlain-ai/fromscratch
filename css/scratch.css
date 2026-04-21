@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: linear-gradient(to bottom, #f8f5f0, #f1ece4);
+    color: #24323d;
+}
+
+.hero {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/e/e6/Basilique_Fourvi%C3%A8re_Lyon.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    background-color: rgba(24, 41, 54, 0.72);
+    color: white;
+    width: 78%;
+    max-width: 900px;
+    text-align: center;
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+.tagline {
+    margin-top: 16px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.nav-bar {
+    background-color: #d8b56a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 16px 20px;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.nav-bar a {
+    color: #1f3542;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+
+.page-wrapper {
+    width: 88%;
+    max-width: 1180px;
+    margin: 40px auto;
+}
+
+.intro-card,
+.lessons-card,
+.video-card,
+.tableau-card,
+.footer-box {
+    background-color: white;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    line-height: 1.7;
+}
+
+.photo-section {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.photo-card {
+    flex: 1 1 300px;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card h3,
+.photo-card p {
+    padding-left: 22px;
+    padding-right: 22px;
+}
+
+.photo-card h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #23485a;
+}
+
+.photo-card p {
+    padding-bottom: 24px;
+    line-height: 1.7;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.story-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    line-height: 1.7;
+}
+
+h2 {
+    color: #23485a;
+    margin-top: 0;
+}
+
+ol, ul {
+    line-height: 1.8;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    margin-top: 20px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.footer-box {
+    text-align: center;
+    background-color: #23485a;
+    color: white;
+}
+
+.footer-box a {
+    color: #f7e7b6;
+    text-decoration: none;
+}
+
+.footer-box a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-overlay {
+        width: 88%;
+        padding: 28px;
+    }
+
+    .page-wrapper {
+        width: 92%;
+    }
+}

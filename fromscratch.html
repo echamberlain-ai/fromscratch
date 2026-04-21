@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mission in France</title>
+    <link rel="stylesheet" href="css/scratch.css">
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <div class="hero" id="top">
+        <div class="hero-overlay">
+            <h1>My Mission in France</h1>
+            <p class="tagline">
+                Serving in the Lyon mission shaped my love for the French language,
+                the people I met, and the places that became deeply meaningful to me —
+                especially Toulouse and Saint-Raphaël.
+            </p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <div class="nav-bar">
+        <a href="cleanindex.html">Professional Site</a>
+        <a href="resume.html">Resume</a>
+        <a href="app.html">Web App</a>
+        <a href="#places">Favorite Places</a>
+        <a href="#video-section">Video</a>
+        <a href="#tableau-section">France Data</a>
+    </div>
+
+    <div class="page-wrapper">
+
+        <!-- INTRO -->
+        <div class="intro-card">
+            <h2>Why This Experience Matters to Me</h2>
+            <p>
+                Serving my mission in France was one of the most meaningful experiences of my life.
+                It helped me grow spiritually, emotionally, and personally. I learned how to work hard,
+                connect with people from different backgrounds, and communicate with greater confidence
+                and compassion in French.
+            </p>
+            <p>
+                France became far more than a place on a map to me. It became a collection of memories,
+                friendships, lessons, and sacred experiences that I will always carry with me.
+            </p>
+        </div>
+
+        <!-- PHOTO SECTION -->
+        <div class="photo-section">
+
+            <div class="photo-card">
+                <img src="assets/img/lyon.jpg" alt="Lyon, France">
+                <h3>Lyon</h3>
+                <p>
+                    Lyon represents the heart of my mission experience. It is full of history,
+                    culture, and meaning, and it reminds me of why I loved serving in France.
+                </p>
+            </div>
+
+            <div class="photo-card" id="places">
+                <img src="assets/img/toulouse.jpg" alt="Toulouse, France">
+                <h3>Toulouse</h3>
+                <p>
+                    Toulouse felt vibrant and full of life. Known as <em>La Ville Rose</em>,
+                    it had a warmth and personality that made it one of my favorite places to serve.
+                </p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/img/saint-raphael.jpg" alt="Saint-Raphaël, France">
+                <h3>Saint-Raphaël</h3>
+                <p>
+                    Saint-Raphaël was peaceful and beautiful. Being near the water made it feel calm
+                    and unforgettable, and it remains one of the most special places from my mission.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- NESTED LIST -->
+        <div class="lessons-card">
+            <h2>Things My Mission Taught Me</h2>
+            <ol>
+                <li>How to love people more deeply
+                    <ul>
+                        <li>Listening with patience</li>
+                        <li>Serving with empathy</li>
+                        <li>Understanding different perspectives</li>
+                    </ul>
+                </li>
+                <li>How to communicate in French</li>
+                <li>How to work through challenges with faith</li>
+                <li>How to appreciate culture and community</li>
+            </ol>
+        </div>
+
+        <!-- VIDEO -->
+        <div class="video-card" id="video-section">
+            <h2>A Glimpse of France</h2>
+            <div class="video-wrapper">
+                <iframe
+                    src="https://www.youtube.com/embed/REDVbTQxMXo"
+                    title="France travel video"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <!-- TABLEAU -->
+        <div class="tableau-card" id="tableau-section">
+            <h2>France Population Visualization</h2>
+
+            <div class='tableauPlaceholder' id='vizFrance'>
+                <noscript>
+                    <a href="https://public.tableau.com/views/departement-France/Frenchpopulation">
+                        <img alt="France Population"
+                             src="https://public.tableau.com/static/images/de/departement-France/Frenchpopulation/1.png" />
+                    </a>
+                </noscript>
+                <object class='tableauViz'>
+                    <param name='host_url' value='https://public.tableau.com/' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='name' value='departement-France/Frenchpopulation' />
+                    <param name='tabs' value='no' />
+                    <param name='toolbar' value='yes' />
+                </object>
+            </div>
+
+            <script>
+                var divElement = document.getElementById('vizFrance');
+                var vizElement = divElement.getElementsByTagName('object')[0];
+                vizElement.style.width = "100%";
+                vizElement.style.height = "700px";
+                var scriptElement = document.createElement("script");
+                scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
+            </script>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer-box">
+            <p><a href="#top">Back to Top</a></p>
+            <p>Created by Ella Chamberlain</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

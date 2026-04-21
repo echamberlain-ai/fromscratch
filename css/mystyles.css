@@ -1,0 +1,31 @@
+header.masthead {
+  background-color: transparent !important;
+  background-blend-mode: normal !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+header.masthead::before {
+  content: none !important;
+  background: none !important;
+}
+
+.site-heading {
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.site-heading h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.site-heading .subheading {
+  font-size: 1.25rem;
+  font-weight: 400;
+}
